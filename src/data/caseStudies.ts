@@ -14,7 +14,6 @@ export interface CaseStudy {
     before: string;
     growth: string;
   }[];
-  creatorsCount: number;
   platforms: string[];
   deliverables: string[];
   quote: {
@@ -26,78 +25,84 @@ export interface CaseStudy {
 
 export const CASE_STUDIES: CaseStudy[] = [
   {
-    id: 'vridhi-finance',
-    client: 'Vridhi Finance',
-    clientCategory: 'Fintech Startup',
-    title: 'From Zero to 8,000 App Installs with a Custom Web App & Google Ads',
-    tagline: '8K Installs · ₹38 Cost-Per-Install · 4.1x ROAS on Google Ads',
-    heroImage: 'https://images.unsplash.com/photo-1559526324-4b87b5e36e44?auto=format&fit=crop&w=1400&q=80',
-    overview: 'Vridhi Finance needed a full digital presence from scratch — a web app, landing pages, and a paid acquisition channel to drive app installs for their personal loan product.',
-    challenge: 'No website, no brand identity, and a tight budget of ₹50K/month for ads in a fiercely competitive fintech space.',
-    solution: 'We built a React web app with a loan eligibility calculator, integrated it with their backend API, and ran hyper-targeted Google Search Ads focused on high-intent keywords like "instant personal loan online".',
+    id: 'finledger',
+    client: 'FinLedger · Austin, TX',
+    clientCategory: 'Fintech SaaS',
+    title: 'Web App Redesign & High-Intent Search Scaled Demos by 3.4x',
+    tagline: '4.1x Google Ads ROAS · $46 Cost/Demo · 1.1s Page Load',
+    heroImage: '/images/case-fintech.jpg',
+    overview:
+      'FinLedger needed to replace a slow legacy marketing site and stop burning $18K/month on broad-match Google Ads with poor landing page conversion.',
+    challenge:
+      'High cost per qualified demo ($142) and a generic WordPress site that failed to convert CFO and controller traffic.',
+    solution:
+      'Rebuilt the web app and interactive ROI calculator in Next.js, then restructured Google Search around exact-intent financial workflows with dedicated landing pages.',
     metrics: [
-      { label: 'App Installs (90 days)', value: '8,200', before: '0', growth: 'From scratch' },
-      { label: 'Cost Per Install', value: '₹38', before: '₹120 industry avg', growth: '68% lower' },
-      { label: 'Google Ads ROAS', value: '4.1x', before: 'No ads running', growth: 'First campaign' },
-      { label: 'Avg. Page Load Speed', value: '1.2s', before: 'No site', growth: '99 PageSpeed' },
+      { label: 'Google Ads ROAS', value: '4.1x', before: '1.3x', growth: '+215%' },
+      { label: 'Cost Per Demo', value: '$46', before: '$142', growth: '68% lower' },
+      { label: 'Page Load Time', value: '1.1s', before: '4.9s', growth: '99 PageSpeed' },
+      { label: 'Qualified Demos', value: '310/mo', before: '90/mo', growth: '+244%' },
     ],
-    creatorsCount: 0,
-    platforms: ['Google Search Ads', 'React Web App', 'Android App'],
-    deliverables: ['Full web app', 'Landing pages', 'Google Ads setup & management'],
+    platforms: ['Next.js', 'Google Search Ads', 'HubSpot'],
+    deliverables: ['Custom Web App', 'Dedicated Ad Landers', 'Conversion Tracking'],
     quote: {
-      text: 'Fluxilin built our entire digital stack in 3 weeks and the Google Ads hit profitability in the first month. Exceptional work.',
-      author: 'Ankush Verma',
-      title: 'Founder, Vridhi Finance',
+      text: 'Fluxilin shipped our Next.js web app and rebuilt our Google Search campaigns in three weeks. Our cost per qualified demo dropped from $142 to $46.',
+      author: 'Marcus Vance',
+      title: 'Co-Founder, FinLedger',
     },
   },
   {
-    id: 'craftlane',
-    client: 'CraftLane',
+    id: 'kanso-goods',
+    client: 'Kanso Goods · Brooklyn, NY',
     clientCategory: 'D2C E-Commerce',
-    title: 'Social Media + SEO Website Drove 3x Revenue in 6 Months',
-    tagline: '3x Revenue · 22K Instagram Followers · 65% Organic Traffic',
-    heroImage: 'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1400&q=80',
-    overview: 'CraftLane sells handcrafted home décor and needed an e-commerce website and consistent social media presence to compete with larger D2C players.',
-    challenge: 'Low brand awareness, no website, and 100% dependency on WhatsApp for orders — completely unscalable.',
-    solution: 'Built a Shopify-based store with custom design, integrated Razorpay, and launched a 3-posts/week Instagram content strategy focused on interior styling reels.',
+    title: 'Custom Storefront & Organic Content Drove 3.2x Monthly Revenue',
+    tagline: '3.2x Revenue · 65% Organic Traffic · $118 Avg. Order Value',
+    heroImage: '/images/case-ecommerce.jpg',
+    overview:
+      'Kanso Goods needed a flagship e-commerce experience that matched their tactile stoneware craft and reduced reliance on expensive Meta ads.',
+    challenge:
+      'Cookie-cutter Shopify theme with slow mobile checkout and inconsistent social storytelling.',
+    solution:
+      'Designed an editorial storefront with instant cart drawer, upsell bundles, and launched a consistent founder-led short-form video cadence.',
     metrics: [
-      { label: 'Monthly Revenue Growth', value: '3.2x', before: '₹1.4L/mo', growth: '+220%' },
-      { label: 'Instagram Followers', value: '22K', before: '800', growth: '+2,650%' },
-      { label: 'Organic Website Traffic', value: '65%', before: '0% (no site)', growth: 'Fully organic' },
-      { label: 'Average Order Value', value: '₹2,100', before: '₹1,400', growth: '+50%' },
+      { label: 'Monthly Revenue', value: '3.2x', before: '$28K/mo', growth: '$90K/mo' },
+      { label: 'Mobile Checkout', value: '4.4%', before: '1.8%', growth: '+144%' },
+      { label: 'Organic Traffic', value: '65%', before: '19%', growth: '+242%' },
+      { label: 'Avg. Order Value', value: '$118', before: '$84', growth: '+40%' },
     ],
-    creatorsCount: 0,
-    platforms: ['Shopify', 'Instagram', 'Google SEO'],
-    deliverables: ['E-commerce website', 'Monthly content calendar', 'SEO blog strategy'],
+    platforms: ['Shopify Plus', 'Next.js', 'Instagram & TikTok'],
+    deliverables: ['Custom Storefront', 'Technical SEO', 'Short-Form Content'],
     quote: {
-      text: 'Within 6 months, 65% of our revenue was coming from the website and Instagram. We stopped relying on WhatsApp entirely.',
-      author: 'Meera Joshi',
-      title: 'Founder, CraftLane',
+      text: 'They replaced our clunky template store with a custom storefront and took over our organic content. Monthly revenue tripled inside two quarters.',
+      author: 'Hannah Lindqvist',
+      title: 'Founder, Kanso Goods',
     },
   },
   {
-    id: 'nexora-saas',
-    client: 'Nexora SaaS',
-    clientCategory: 'B2B SaaS',
-    title: 'CRM + AI Chatbot Reduced Lead Response Time by 90%',
-    tagline: '90% Faster Response · 3x Lead Conversion · ₹0 Extra Headcount',
-    heroImage: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1400&q=80',
-    overview: 'Nexora was losing leads because their sales team could not follow up fast enough. We built an AI-powered chatbot on their website and integrated it with HubSpot CRM.',
-    challenge: 'Leads coming in via website form were waiting 24-48 hours for a response — by which time, competitors had already closed the deal.',
-    solution: 'Deployed a custom AI chatbot (Gemini API) that qualifies leads, books demo calls, and pushes data into HubSpot automatically — zero manual effort.',
+    id: 'relayops',
+    client: 'RelayOps · Chicago, IL',
+    clientCategory: 'B2B AI & RevOps',
+    title: 'AI Lead Qualification & HubSpot Automation Cut Response Time 90%',
+    tagline: '< 30s Speed-to-Lead · 38% Demo Booking · $0 Added SDR Cost',
+    heroImage: 'custom-relayops-ui',
+    overview:
+      'RelayOps was losing enterprise inbound leads because manual CRM routing took 24–48 hours. We engineered an AI triage agent wired directly into HubSpot.',
+    challenge:
+      'Inbound form fills sat in an unmonitored inbox overnight, causing qualified US prospects to book with competitors.',
+    solution:
+      'Built a custom LLM qualification agent integrated with HubSpot CRM, Clearbit enrichment, and instant Calendly routing.',
     metrics: [
-      { label: 'Lead Response Time', value: '< 30 sec', before: '24–48 hours', growth: '90% faster' },
-      { label: 'Demo Booking Rate', value: '38%', before: '11%', growth: '+245%' },
-      { label: 'Lead-to-Customer Rate', value: '3x', before: '8%', growth: '24% close rate' },
-      { label: 'Extra Headcount Hired', value: '₹0', before: '₹2.4L/mo SDR cost', growth: 'Full savings' },
+      { label: 'Speed-to-Lead', value: '25 sec', before: '36 hours', growth: '99% faster' },
+      { label: 'Demo Book Rate', value: '38%', before: '11%', growth: '+245%' },
+      { label: 'Pipeline Close', value: '24%', before: '8%', growth: '3x Lift' },
+      { label: 'SDR Overhead', value: '$0', before: '$6.5K/mo', growth: 'Full Savings' },
     ],
-    creatorsCount: 0,
-    platforms: ['HubSpot CRM', 'Gemini AI', 'Next.js'],
-    deliverables: ['AI chatbot integration', 'HubSpot CRM setup', 'Lead automation workflows'],
+    platforms: ['HubSpot CRM', 'OpenAI / Claude', 'n8n Webhooks'],
+    deliverables: ['AI Qualification Agent', 'HubSpot Architecture', 'Automated Routing'],
     quote: {
-      text: 'The AI chatbot pays for itself every single month. We went from losing leads to booking demos while we sleep.',
-      author: 'Rohan Kapoor',
-      title: 'CEO, Nexora SaaS',
+      text: 'Their AI qualification agent and HubSpot automation cut our speed-to-lead from 36 hours to 25 seconds. It paid for the entire engagement in week two.',
+      author: 'Devon Brooks',
+      title: 'VP of Revenue, RelayOps',
     },
   },
 ];

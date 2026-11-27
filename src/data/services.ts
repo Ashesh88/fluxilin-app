@@ -1,80 +1,79 @@
 export interface ServiceItem {
   id: string;
+  index: string;
   title: string;
   tagline: string;
   description: string;
-  colSpan: string;
   features: string[];
   metric: string;
   iconName: string;
-  gradient: string;
 }
 
 export const SERVICES: ServiceItem[] = [
   {
     id: 'web-development',
-    title: 'Web Design & Development',
-    tagline: 'Fast. Modern. Conversion-Optimised.',
-    description: 'We build lightning-fast websites and web apps using Next.js, React, and Tailwind — designed to convert visitors into paying customers. From landing pages to full-stack SaaS platforms.',
-    colSpan: 'md:col-span-8',
-    features: ['Custom UI/UX Design', 'Next.js / React / Node.js', 'SEO & Core Web Vitals Optimised'],
-    metric: '99+ PageSpeed Score',
+    index: '01',
+    title: 'Web Engineering & Design',
+    tagline: 'Next.js · React · Shopify',
+    description:
+      'Custom marketing sites, SaaS frontends, and headless storefronts built for speed and clarity. Sub-second page loads, accessible markup, and zero bloated templates.',
+    features: ['Custom Editorial UI/UX', 'Next.js / TypeScript / Tailwind', '99+ Core Web Vitals & Technical SEO'],
+    metric: '1.1s Avg. Load',
     iconName: 'Globe',
-    gradient: 'from-indigo-500/20 via-violet-500/10 to-transparent',
   },
   {
     id: 'app-development',
-    title: 'Mobile App Development',
-    tagline: 'iOS & Android. One Codebase.',
-    description: 'Cross-platform mobile apps built with React Native or Flutter. From MVP to full product — we design, develop, and launch apps that users actually love.',
-    colSpan: 'md:col-span-4',
-    features: ['React Native / Flutter', 'App Store & Play Store Launch', 'Push Notifications & Analytics'],
-    metric: 'Cross-Platform in One Build',
+    index: '02',
+    title: 'iOS & Android Apps',
+    tagline: 'React Native · Flutter',
+    description:
+      'Production-ready mobile apps shipped from a single clean codebase. We handle architecture, API integration, App Store / Play Store submission, and telemetry.',
+    features: ['Native-Feel Cross-Platform Builds', 'Stripe / Apple Pay Integration', 'App Store & Play Store Launch'],
+    metric: '6-Week MVP',
     iconName: 'Smartphone',
-    gradient: 'from-violet-500/20 via-indigo-500/10 to-transparent',
   },
   {
     id: 'ai-integration',
-    title: 'AI & Automation Integration',
-    tagline: 'Automate. Scale. Dominate.',
-    description: 'We integrate cutting-edge AI into your existing tools — chatbots, content generation, lead scoring, predictive analytics, and workflow automation using OpenAI, Gemini, and custom LLM pipelines.',
-    colSpan: 'md:col-span-4',
-    features: ['ChatGPT / Gemini API Integration', 'AI Chatbots & Lead Bots', 'Workflow Automation (n8n / Zapier)'],
-    metric: '10x Faster Operations',
+    index: '03',
+    title: 'AI Workflows & Agents',
+    tagline: 'OpenAI · Claude · Gemini',
+    description:
+      'Practical AI systems wired directly into your operations — custom RAG knowledge bases, automated lead qualification, document parsing, and internal copilots.',
+    features: ['Custom LLM & RAG Pipelines', '24/7 AI Support & Lead Agents', 'n8n / Zapier / Webhook Automation'],
+    metric: '18 hrs/wk Saved',
     iconName: 'Sparkles',
-    gradient: 'from-lime-500/20 via-green-500/10 to-transparent',
   },
   {
     id: 'crm-systems',
-    title: 'CRM Setup & Custom Systems',
-    tagline: 'Never Lose a Lead Again.',
-    description: 'We set up and customise CRM systems (HubSpot, Zoho, custom-built) so your sales pipeline, follow-ups, and client data are fully automated and organised — no more spreadsheet chaos.',
-    colSpan: 'md:col-span-8',
-    features: ['HubSpot / Zoho / Custom CRM', 'Sales Pipeline Automation', 'Lead Scoring & Email Sequences'],
-    metric: '3x Faster Deal Closure',
+    index: '04',
+    title: 'CRM Architecture & RevOps',
+    tagline: 'HubSpot · Salesforce · Custom',
+    description:
+      'Stop losing inbound leads in spreadsheets. We architect clean CRM pipelines, automated follow-up sequences, and real-time attribution dashboards.',
+    features: ['HubSpot / Pipedrive / Custom CRM', 'Automated Lead Routing & Scoring', 'Calendar & Email Sequence Sync'],
+    metric: '3.1x Faster Close',
     iconName: 'Target',
-    gradient: 'from-amber-500/20 via-orange-500/10 to-transparent',
   },
   {
     id: 'google-ads',
-    title: 'Google Ads Management',
-    tagline: 'Every Rupee Working Harder.',
-    description: 'Data-driven Google Ads campaigns — Search, Display, Shopping, and YouTube. We handle keyword research, ad copy, bidding strategy, A/B testing, and weekly reporting for maximum ROAS.',
-    colSpan: 'md:col-span-6',
-    features: ['Search, Display & Shopping Ads', 'Conversion Tracking Setup', 'A/B Testing & ROAS Optimisation'],
-    metric: '4.2x Average ROAS',
+    index: '05',
+    title: 'Google Ads & Paid Search',
+    tagline: 'Search · Shopping · YouTube',
+    description:
+      'High-intent paid acquisition managed without wasted spend. Tight keyword sculpting, custom landing pages, server-side conversion tracking, and weekly P&L reporting.',
+    features: ['High-Intent Search & Shopping', 'Server-Side Conversion Tracking', 'Dedicated Landing Page A/B Tests'],
+    metric: '4.2x Blended ROAS',
     iconName: 'BarChart3',
-    gradient: 'from-blue-500/20 via-indigo-500/10 to-transparent',
   },
   {
     id: 'social-media',
-    title: 'Social Media Management',
-    tagline: 'Content That Builds Brands.',
-    description: 'Full-service social media management across Instagram, LinkedIn, Facebook, and X. Strategy, content creation, scheduling, community management, and monthly performance reports.',
-    colSpan: 'md:col-span-6',
-    features: ['Content Strategy & Calendar', 'Reels / Posts / Stories Creation', 'Monthly Analytics & Growth Report'],
-    metric: '5x Organic Reach Growth',
+    index: '06',
+    title: 'Social & Founder Content',
+    tagline: 'LinkedIn · X · Instagram',
+    description:
+      'Consistent, non-generic content that builds authority with US buyers. We handle positioning, short-form editing, LinkedIn ghostwriting, and community growth.',
+    features: ['Founder LinkedIn & X Positioning', 'Short-Form Video & Motion Edits', 'Monthly Pipeline Attribution'],
+    metric: '4.6x Inbound Lift',
     iconName: 'Crown',
-    gradient: 'from-rose-500/20 via-pink-500/10 to-transparent',
   },
 ];

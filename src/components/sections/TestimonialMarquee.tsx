@@ -7,27 +7,33 @@ import { TESTIMONIALS, Testimonial } from '@/data/testimonials';
 
 function TestimonialCard({ item }: { item: Testimonial }) {
   return (
-    <div className="w-[340px] sm:w-[380px] shrink-0 mx-3 p-6 rounded-2xl bg-surface border border-border-subtle hover:border-border transition-colors flex flex-col justify-between">
+    <div className="w-[340px] sm:w-[400px] shrink-0 mx-3 p-6 bg-surface border border-border hover:border-main transition-colors flex flex-col justify-between">
       <div>
         <div className="flex items-center justify-between mb-4">
-          <span className="font-display font-bold text-sm text-main">{item.logoText}</span>
+          <span className="font-mono text-xs uppercase tracking-wider font-semibold text-main">
+            {item.logoText}
+          </span>
           <div className="flex items-center gap-0.5">
-            {[...Array(5)].map((_, i) => <Star key={i} className="w-3 h-3 fill-[#A3E635] text-[#A3E635]" />)}
+            {[...Array(5)].map((_, i) => (
+              <Star key={i} className="w-3 h-3 fill-[var(--accent)] text-[var(--accent)]" />
+            ))}
           </div>
         </div>
-        <p className="text-sm text-muted leading-relaxed italic mb-5">"{item.quote}"</p>
+        <p className="text-sm text-muted leading-relaxed mb-6">“{item.quote}”</p>
       </div>
-      <div className="pt-4 border-t border-border-subtle flex items-center justify-between">
+      <div className="pt-4 border-t border-border-subtle flex items-center justify-between gap-3">
         <div className="flex items-center gap-3">
-          <div className="relative w-9 h-9 rounded-full overflow-hidden border border-border">
-            <Image src={item.avatar} alt={item.name} fill className="object-cover" />
+          <div className="relative w-9 h-9 overflow-hidden border border-border shrink-0">
+            <Image src={item.avatar} alt={item.name} fill unoptimized className="object-cover" />
           </div>
           <div>
             <div className="text-xs font-semibold text-main">{item.name}</div>
-            <div className="text-[10px] text-subtle">{item.role}, {item.company}</div>
+            <div className="text-[11px] text-subtle">
+              {item.role}, {item.company}
+            </div>
           </div>
         </div>
-        <span className="text-[10px] font-bold text-[#A3E635] bg-[#A3E635]/10 px-2.5 py-1 rounded-full whitespace-nowrap">
+        <span className="font-mono text-[10px] font-medium text-[var(--accent)] border border-border px-2.5 py-1 whitespace-nowrap">
           {item.highlightMetric}
         </span>
       </div>
@@ -40,15 +46,16 @@ export function TestimonialMarquee() {
   const row2 = TESTIMONIALS.slice(3, 6);
 
   return (
-    <section className="py-28 bg-base relative overflow-hidden">
-      <div className="max-w-7xl mx-auto px-6 lg:px-8 mb-14">
-        <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-[#6366F1] mb-4">
-          <div className="w-8 h-px bg-[#6366F1]" /> Social Proof
-        </div>
-        <h2 className="font-display text-4xl sm:text-5xl font-bold text-main leading-tight">
-          Trusted by growth teams
-          <br />
-          <span className="text-muted">at India's leading brands.</span>
+    <section className="py-28 bg-base border-b border-border overflow-hidden">
+      <div className="max-w-7xl mx-auto px-6 lg:px-10 mb-14">
+        <p className="font-mono text-xs uppercase tracking-[0.2em] text-[var(--accent)] mb-4">
+          05 / Client Notes
+        </p>
+        <h2 className="font-display text-4xl sm:text-5xl font-bold text-main leading-[1.08] tracking-tight">
+          Trusted by founders{' '}
+          <span className="font-serif italic font-normal text-muted">
+            across Austin, NY &amp; SF.
+          </span>
         </h2>
       </div>
 

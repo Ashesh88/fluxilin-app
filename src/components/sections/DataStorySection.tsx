@@ -1,95 +1,102 @@
 'use client';
 
 import React from 'react';
-import { motion } from 'framer-motion';
-import { ArrowUpRight, TrendingUp, Globe, Zap, Award, Flame } from 'lucide-react';
+import { TrendingUp, Globe, Zap, Award, Flame } from 'lucide-react';
 import { MARKET_2026_STATS } from '@/data/stats';
 
 const FEATURED = {
-  metric: '94%',
-  label: 'of First Impressions Are Design-Based',
-  growth: 'Design = Revenue',
+  metric: '50ms',
+  label: 'To Earn or Lose a US Buyer’s Trust',
+  growth: '2.8x Conversion Lift',
   bullets: [
-    'Users form a website opinion in under 50 milliseconds',
-    'Businesses with modern websites convert 2.8x more visitors into leads',
-    'Google rewards fast, mobile-optimised sites with top rankings',
+    'Visitors form a credibility judgment in under 50 milliseconds',
+    'Bespoke, fast-loading Next.js sites convert 2.8x more demos than templates',
+    'Sub-60s AI + CRM follow-up captures leads before competitors reply',
   ],
 };
 
 const iconMap: Record<string, React.ReactNode> = {
-  'web-impact': <Flame className="w-5 h-5" />,
-  'ai-growth': <Zap className="w-5 h-5" />,
-  'google-ads-roi': <TrendingUp className="w-5 h-5" />,
-  'mobile-first': <Globe className="w-5 h-5" />,
-  'social-commerce': <Award className="w-5 h-5" />,
+  'web-impact': <Flame className="w-4 h-4" />,
+  'ai-growth': <Zap className="w-4 h-4" />,
+  'google-ads-roi': <TrendingUp className="w-4 h-4" />,
+  'mobile-first': <Globe className="w-4 h-4" />,
+  'social-commerce': <Award className="w-4 h-4" />,
 };
 
 export function DataStorySection() {
   return (
-    <section id="roi-story" className="py-28 bg-surface relative overflow-hidden">
-      <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-[#A3E635]/5 rounded-full blur-[120px] pointer-events-none" />
-
-      <div className="max-w-7xl mx-auto px-6 lg:px-8">
+    <section id="roi-story" className="py-28 bg-surface border-b border-border">
+      <div className="max-w-7xl mx-auto px-6 lg:px-10">
         {/* Header */}
-        <div className="mb-16">
-          <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-[#A3E635] mb-4">
-            <div className="w-8 h-px bg-[#A3E635]" /> 2026 Market Data
-          </div>
-          <h2 className="font-display text-4xl sm:text-5xl font-bold text-main leading-tight">
-            The numbers don't lie.
-            <br />
-            <span className="text-muted">Digital wins every time.</span>
+        <div className="mb-14">
+          <p className="font-mono text-xs uppercase tracking-[0.2em] text-[var(--accent)] mb-4">
+            01 / Market Reality
+          </p>
+          <h2 className="font-display text-4xl sm:text-5xl font-bold text-main leading-[1.08] tracking-tight">
+            Speed and craft compound.{' '}
+            <span className="font-serif italic font-normal text-muted">
+              Generic templates don’t.
+            </span>
           </h2>
         </div>
 
-        {/* Featured hero stat */}
-        <div className="mb-8 p-8 lg:p-12 rounded-3xl bg-gradient-to-br from-[#6366F1]/20 via-card to-card border border-[#6366F1]/30 relative overflow-hidden">
-          <div className="absolute top-0 right-0 w-72 h-72 bg-[#6366F1]/10 rounded-full blur-3xl" />
-          <div className="relative grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
-            <div>
-              <p className="text-sm text-[#818CF8] font-semibold mb-3 uppercase tracking-widest">Why Going Digital Is Non-Negotiable</p>
-              <div className="font-display text-5xl lg:text-7xl font-bold text-main mb-3">{FEATURED.metric}</div>
-              <p className="text-lg text-muted mb-6">{FEATURED.label}</p>
-              <div className="inline-flex items-center gap-2 bg-[#A3E635]/10 border border-[#A3E635]/30 text-[#A3E635] text-sm font-semibold px-4 py-2 rounded-full">
-                <TrendingUp className="w-4 h-4" />
-                {FEATURED.growth}
+        {/* Featured Editorial Benchmark (Fixed contrast for both Light & Dark mode) */}
+        <div className="mb-10 p-8 lg:p-12 bg-base border border-border grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div className="lg:col-span-5">
+            <p className="font-mono text-xs text-[var(--accent)] uppercase tracking-widest mb-3">
+              US Buyer Benchmark
+            </p>
+            <div className="font-display text-5xl lg:text-7xl font-bold text-main mb-2">
+              {FEATURED.metric}
+            </div>
+            <p className="text-lg text-muted mb-6">{FEATURED.label}</p>
+            <span className="inline-flex items-center gap-2 border border-border bg-surface text-main font-mono text-xs uppercase tracking-wider px-4 py-2">
+              <TrendingUp className="w-3.5 h-3.5 text-[var(--accent)]" />
+              {FEATURED.growth}
+            </span>
+          </div>
+
+          <div className="lg:col-span-7 space-y-4 lg:border-l lg:border-border lg:pl-10">
+            {FEATURED.bullets.map((b, i) => (
+              <div key={i} className="flex items-start gap-4">
+                <span className="font-mono text-xs text-[var(--accent)] mt-1 shrink-0">
+                  0{i + 1}
+                </span>
+                <p className="text-main text-base leading-relaxed">{b}</p>
               </div>
-            </div>
-            <div className="space-y-4">
-              {FEATURED.bullets.map((b, i) => (
-                <div key={i} className="flex items-start gap-3">
-                  <div className="w-6 h-6 rounded-full bg-[#6366F1]/20 border border-[#6366F1]/30 flex items-center justify-center shrink-0 mt-0.5">
-                    <div className="w-2 h-2 rounded-full bg-[#6366F1]" />
-                  </div>
-                  <p className="text-muted text-sm leading-relaxed">{b}</p>
-                </div>
-              ))}
-            </div>
+            ))}
           </div>
         </div>
 
-        {/* 4 stat cards */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        {/* 4 stat blocks — architectural hairline cells */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 border-t border-l border-border">
           {MARKET_2026_STATS.slice(1).map((stat) => (
-            <motion.div
+            <div
               key={stat.id}
-              whileHover={{ y: -4 }}
-              transition={{ duration: 0.2 }}
-              className="p-6 rounded-2xl bg-card border border-border-subtle hover:border-border group transition-colors"
+              className="p-6 bg-surface hover:bg-base border-r border-b border-border transition-colors"
             >
-              <div className="flex items-center justify-between mb-5">
-                <div className="w-9 h-9 rounded-lg bg-card group-hover:bg-[#6366F1]/20 text-[#6366F1] flex items-center justify-center transition-colors">
+              <div className="flex items-center justify-between mb-6">
+                <div className="w-8 h-8 border border-border text-[var(--accent)] flex items-center justify-center">
                   {iconMap[stat.id]}
                 </div>
-                <span className="text-[10px] font-semibold text-[#A3E635] bg-[#A3E635]/10 px-2 py-0.5 rounded-full">
+                <span className="font-mono text-[10px] uppercase tracking-wider text-muted border border-border px-2 py-0.5">
                   {stat.trend}
                 </span>
               </div>
 
-              <div className="font-display text-3xl font-bold text-main mb-2">{stat.metric}</div>
-              <p className="text-xs font-semibold text-muted mb-3 leading-snug">{stat.label}</p>
-              <div className="text-[10px] text-subtle border-t border-border-subtle pt-3">{stat.source}</div>
-            </motion.div>
+              <div className="font-display text-3xl font-bold text-main mb-2">
+                {stat.metric}
+              </div>
+              <p className="text-xs font-semibold text-main mb-2 leading-snug">
+                {stat.label}
+              </p>
+              <p className="text-xs text-muted leading-relaxed mb-4">
+                {stat.subtext}
+              </p>
+              <div className="font-mono text-[10px] text-subtle border-t border-border-subtle pt-3">
+                {stat.source}
+              </div>
+            </div>
           ))}
         </div>
       </div>
