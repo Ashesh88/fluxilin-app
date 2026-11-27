@@ -86,7 +86,7 @@ export function WhatIsInfluencerMarketing() {
               </div>
               <div className="flex items-start gap-2 text-xs text-main leading-relaxed">
                 <Check className="w-3.5 h-3.5 text-[#A3E635] mt-0.5 shrink-0" />
-                {row.influencer.split('—')[0]}
+                {row.digital.split('—')[0]}
               </div>
             </div>
           ))}

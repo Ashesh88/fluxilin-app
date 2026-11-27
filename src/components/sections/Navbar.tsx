@@ -7,9 +7,9 @@ import { ArrowUpRight, Menu, X } from 'lucide-react';
 import { ThemeToggle } from '@/components/ui/ThemeToggle';
 
 const navLinks = [
-  { name: 'What We Do', href: '#services' },
+  { name: 'Services', href: '#services' },
   { name: 'Results', href: '#case-studies' },
-  { name: 'Creators', href: '#roster' },
+  { name: 'Case Studies', href: '#case-studies' },
   { name: 'Process', href: '#process' },
   { name: 'Websites', href: '/websites' },
 ];
@@ -144,4 +144,6 @@ export function Navbar() {
     </header>
   );
 }
+
+
 

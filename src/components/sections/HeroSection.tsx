@@ -9,10 +9,10 @@ import { HeroScene } from '@/components/3d/HeroScene';
 import { useIsDesktop } from '@/lib/useIsDesktop';
 
 const STATS = [
-  { value: 68, suffix: '+', label: 'Campaigns Live' },
-  { value: 12, suffix: 'M+', label: 'Verified Reach' },
-  { value: 3.4, suffix: 'x', label: 'Avg ROAS', decimals: 1 },
-  { value: 85, suffix: '%', label: 'Brand Retention' },
+  { value: 80, suffix: '+', label: 'Projects Delivered' },
+  { value: 50, suffix: '+', label: 'Happy Clients' },
+  { value: 4.9, suffix: '/5', label: 'Client Rating', decimals: 1 },
+  { value: 3, suffix: ' days', label: 'First Mockup' },
 ];
 
 export function HeroSection() {
@@ -48,7 +48,7 @@ export function HeroSection() {
             className="inline-flex items-center gap-2 bg-[#6366F1]/10 border border-[#6366F1]/30 text-[#818CF8] text-xs font-semibold uppercase tracking-widest px-4 py-1.5 rounded-full mb-8"
           >
             <span className="w-1.5 h-1.5 rounded-full bg-[#A3E635] animate-pulse" />
-            India's #1 Influencer Marketing Agency
+            Full-Service Digital Agency — India
           </motion.div>
 
           {/* Headline */}
@@ -58,10 +58,10 @@ export function HeroSection() {
             transition={{ duration: 0.6, delay: 0.1 }}
             className="font-display text-5xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-main leading-[1.05] mb-6"
           >
-            Creators That{' '}
-            <span className="text-gradient-primary">Drive Revenue.</span>
+            We Build Digital{' '}
+            <span className="text-gradient-primary">Products That</span>
             <br />
-            Not Just Views.
+            Grow Businesses.
           </motion.h1>
 
 
@@ -72,8 +72,8 @@ export function HeroSection() {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="text-lg text-muted max-w-lg leading-relaxed mb-10"
           >
-            We pair high-growth Indian brands with verified creators across
-            8 regional languages. Every campaign tracked to the rupee.
+            Web development, mobile apps, AI integration, CRM, Google Ads,
+            and social media — everything your business needs to scale, under one roof.
           </motion.p>
 
           {/* CTAs */}
@@ -87,7 +87,7 @@ export function HeroSection() {
               href="#contact"
               className="inline-flex items-center justify-center gap-2 bg-[#6366F1] hover:bg-[#4F46E5] text-main font-semibold px-7 py-3.5 rounded-xl transition-all duration-200 hover:shadow-lg hover:shadow-[#6366F1]/30 hover:-translate-y-0.5"
             >
-              Launch Your Campaign
+              Start Your Project
               <ArrowUpRight className="w-4 h-4" />
             </a>
             <a

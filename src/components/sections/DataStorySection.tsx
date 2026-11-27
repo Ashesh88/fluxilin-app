@@ -6,22 +6,22 @@ import { ArrowUpRight, TrendingUp, Globe, Zap, Award, Flame } from 'lucide-react
 import { MARKET_2026_STATS } from '@/data/stats';
 
 const FEATURED = {
-  metric: '₹3,480 Cr',
-  label: "India's Creator Economy by 2026",
-  growth: '+32.4% YoY',
+  metric: '94%',
+  label: 'of First Impressions Are Design-Based',
+  growth: 'Design = Revenue',
   bullets: [
-    '68% of fresh ad budgets shifting to creator-led social commerce',
-    '8.2x faster checkout rate vs static display ads',
-    '74% of growth coming from Tier 2/3 markets',
+    'Users form a website opinion in under 50 milliseconds',
+    'Businesses with modern websites convert 2.8x more visitors into leads',
+    'Google rewards fast, mobile-optimised sites with top rankings',
   ],
 };
 
 const iconMap: Record<string, React.ReactNode> = {
-  'market-size': <Flame className="w-5 h-5" />,
-  'roi-superiority': <TrendingUp className="w-5 h-5" />,
-  'regional-power': <Globe className="w-5 h-5" />,
-  'gen-z-engagement': <Zap className="w-5 h-5" />,
-  'long-term-lift': <Award className="w-5 h-5" />,
+  'web-impact': <Flame className="w-5 h-5" />,
+  'ai-growth': <Zap className="w-5 h-5" />,
+  'google-ads-roi': <TrendingUp className="w-5 h-5" />,
+  'mobile-first': <Globe className="w-5 h-5" />,
+  'social-commerce': <Award className="w-5 h-5" />,
 };
 
 export function DataStorySection() {
@@ -38,7 +38,7 @@ export function DataStorySection() {
           <h2 className="font-display text-4xl sm:text-5xl font-bold text-main leading-tight">
             The numbers don't lie.
             <br />
-            <span className="text-muted">Creator marketing wins.</span>
+            <span className="text-muted">Digital wins every time.</span>
           </h2>
         </div>
 
@@ -47,7 +47,7 @@ export function DataStorySection() {
           <div className="absolute top-0 right-0 w-72 h-72 bg-[#6366F1]/10 rounded-full blur-3xl" />
           <div className="relative grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
             <div>
-              <p className="text-sm text-[#818CF8] font-semibold mb-3 uppercase tracking-widest">Industry Milestone</p>
+              <p className="text-sm text-[#818CF8] font-semibold mb-3 uppercase tracking-widest">Why Going Digital Is Non-Negotiable</p>
               <div className="font-display text-5xl lg:text-7xl font-bold text-main mb-3">{FEATURED.metric}</div>
               <p className="text-lg text-muted mb-6">{FEATURED.label}</p>
               <div className="inline-flex items-center gap-2 bg-[#A3E635]/10 border border-[#A3E635]/30 text-[#A3E635] text-sm font-semibold px-4 py-2 rounded-full">
