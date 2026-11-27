@@ -7,39 +7,39 @@ import { CheckCircle2 } from 'lucide-react';
 const STEPS = [
   {
     num: '01',
-    title: 'Brand Brief',
-    desc: 'We unpack your CAC targets, audience tier (1/2/3), and primary KPI — GMV, installs, or authority building.',
-    deliverables: ['Media mix blueprint', 'Competitor creator audit', 'Budget allocation model'],
+    title: 'Discovery Call',
+    desc: 'We understand your business goals, target audience, timeline, and budget in a free 30-minute call.',
+    deliverables: ['Project scope document', 'Tech stack recommendation', 'Timeline & cost estimate'],
   },
   {
     num: '02',
-    title: 'Creator Shortlist',
-    desc: 'Our 45-point screener eliminates fake engagement, bot audiences, and misaligned demographics.',
-    deliverables: ['Fraud-screened creator deck', 'Audience overlap analysis', 'Rate negotiation'],
+    title: 'Strategy & Planning',
+    desc: 'We map out the full project — wireframes, architecture, ad strategy, or content calendar depending on your needs.',
+    deliverables: ['Detailed project roadmap', 'Design wireframes / ad plan', 'Milestone schedule'],
   },
   {
     num: '03',
-    title: 'Creative Strategy',
-    desc: 'We build hook frameworks that feel 100% native — not branded ad copy that audiences ignore.',
-    deliverables: ['Custom scripts & storyboards', 'A/B hook variations', 'ASCI compliance check'],
+    title: 'Design & Build',
+    desc: 'Our team executes with weekly check-ins. You see progress, give feedback, and stay in full control.',
+    deliverables: ['Weekly progress updates', 'Staging environment access', 'Revision rounds included'],
   },
   {
     num: '04',
-    title: 'Content Production',
-    desc: 'Product seeding, shoot management, editorial feedback — handled entirely by our studio team.',
-    deliverables: ['High-res master edits', 'Multi-format exports', 'Ad whitelisting approvals'],
+    title: 'Review & Refine',
+    desc: 'We test everything thoroughly — across devices, browsers, and real use cases — before anything goes live.',
+    deliverables: ['QA & performance testing', 'Mobile & cross-browser checks', 'Speed & SEO audit'],
   },
   {
     num: '05',
-    title: 'Campaign Launch',
-    desc: 'Synchronized publishing during peak hours to trigger algorithmic momentum across platforms.',
-    deliverables: ['Live UTM dashboard', 'Promo code attribution', 'Real-time comment monitoring'],
+    title: 'Launch',
+    desc: 'Go live with confidence. We handle deployment, domain setup, tracking, and all the technical details.',
+    deliverables: ['Live deployment', 'Analytics & tracking setup', 'Launch checklist verified'],
   },
   {
     num: '06',
-    title: 'ROI Report',
-    desc: 'Board-ready ROAS analysis, top-performing asset breakdown, and the next-sprint playbook.',
-    deliverables: ['Revenue attribution PDF', 'Asset rights for paid ads', 'Scaling recommendations'],
+    title: 'Support & Scale',
+    desc: 'Post-launch, we monitor performance, provide support, and optimize for better results over time.',
+    deliverables: ['30-day post-launch support', 'Performance report', 'Scaling recommendations'],
   },
 ];
 
@@ -55,9 +55,9 @@ export function ProcessTimeline() {
             <div className="w-8 h-px bg-[#A3E635]" /> Our Process
           </div>
           <h2 className="font-display text-4xl sm:text-5xl font-bold text-main leading-tight">
-            From brief to ROAS.
+            From brief to launch.
             <br />
-            <span className="text-muted">6 phases. Zero guesswork.</span>
+            <span className="text-muted">6 phases. Zero surprises.</span>
           </h2>
         </div>
 

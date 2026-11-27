@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import React, { useState } from 'react';
 import Link from 'next/link';
@@ -8,13 +8,17 @@ import { InstagramIcon, YoutubeIcon, LinkedinIcon, TwitterIcon } from '@/compone
 
 const LINKS: Record<string, { name: string; href: string }[]> = {
   Company: [
-    { name: 'About Us', href: '#about' },
     { name: 'Case Studies', href: '#case-studies' },
+    { name: 'Our Process', href: '#process' },
+    { name: 'Contact Us', href: '#contact' },
   ],
   Services: [
-    { name: 'Creator Matchmaking', href: '#services' },
-    { name: 'Vernacular Campaigns', href: '#services' },
-    { name: 'UGC Lab', href: '#services' },
+    { name: 'Web Development', href: '#services' },
+    { name: 'App Development', href: '#services' },
+    { name: 'AI Integration', href: '#services' },
+    { name: 'Google Ads', href: '#services' },
+    { name: 'Social Media', href: '#services' },
+    { name: 'Website Pricing', href: '/websites' },
   ],
 };
 
@@ -73,7 +77,7 @@ export function Footer() {
             </Link>
 
             <p className="text-sm text-subtle leading-relaxed mb-6 max-w-xs">
-              India's performance-first influencer marketing agency. Real reach. Verified ROAS. Zero vanity metrics.
+              Full-service digital agency â€” web development, mobile apps, AI integration, Google Ads, and social media. All under one roof.
             </p>
 
             <div className="flex items-center gap-3 mb-8">
@@ -103,7 +107,7 @@ export function Footer() {
               <form onSubmit={onSubmit} className="flex gap-2 max-w-sm">
                 <input
                   type="email" required value={email} onChange={(e) => setEmail(e.target.value)}
-                  placeholder="Get monthly creator intel"
+                  placeholder="Get monthly digital tips"
                   className="flex-grow px-3.5 py-2.5 rounded-xl bg-surface border border-border-subtle text-sm text-main placeholder-[#4B4B63] focus:outline-none focus:border-[#6366F1] transition-colors"
                 />
                 <button type="submit"
@@ -140,14 +144,14 @@ export function Footer() {
             <div className="space-y-3">
               <div className="flex items-center gap-2 text-xs text-[#A3E635]">
                 <span className="w-2 h-2 rounded-full bg-[#A3E635] animate-pulse" />
-                Q4 slots open
+                Taking new projects
               </div>
               <a
                 href="#contact"
                 onClick={(e) => handleAnchorClick(e, '#contact')}
                 className="w-full inline-flex items-center justify-center gap-2 bg-[#6366F1] hover:bg-[#4F46E5] text-white text-sm font-semibold px-4 py-3 rounded-xl transition-colors"
               >
-                Launch Campaign
+                Start a Project
                 <ArrowUpRight className="w-3.5 h-3.5" />
               </a>
 
@@ -157,7 +161,7 @@ export function Footer() {
                   <Phone className="w-3.5 h-3.5 text-[#A3E635]" />
                   +91 92146 45840
                 </a>
-                <a href="https://wa.me/919214645840?text=Hi%20Fluxilin%2C%20I%20want%20to%20discuss%20an%20influencer%20campaign" target="_blank" rel="noopener noreferrer" className="text-xs text-muted hover:text-[#A3E635] flex items-center gap-2 transition-colors">
+                <a href="https://wa.me/919214645840?text=Hi%20Fluxilin%2C%20I%20want%20to%20discuss%20an%20project." target="_blank" rel="noopener noreferrer" className="text-xs text-muted hover:text-[#A3E635] flex items-center gap-2 transition-colors">
                   <MessageCircle className="w-3.5 h-3.5 text-[#A3E635]" />
                   Chat on WhatsApp
                 </a>
@@ -172,7 +176,7 @@ export function Footer() {
 
         {/* Bottom bar */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-subtle">
-          <div>© {new Date().getFullYear()} Fluxilin Media Pvt. Ltd. All rights reserved.</div>
+          <div>Â© {new Date().getFullYear()} Fluxilin Media Pvt. Ltd. All rights reserved.</div>
           <div className="flex items-center gap-5">
             {LEGAL.map((item) => (
               <Link
@@ -189,3 +193,4 @@ export function Footer() {
     </footer>
   );
 }
+
