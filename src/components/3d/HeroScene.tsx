@@ -62,7 +62,7 @@ function Interactive3DObject() {
       {/* Matte architectural charcoal core */}
       <mesh
         ref={meshRef}
-        scale={hovered ? 1.38 : 1.28}
+        scale={hovered ? 0.95 : 0.88}
         onPointerOver={() => setHovered(true)}
         onPointerOut={() => setHovered(false)}
       >
@@ -75,7 +75,7 @@ function Interactive3DObject() {
       </mesh>
 
       {/* Crisp Vermilion architectural wireframe */}
-      <mesh ref={wireframeRef} scale={hovered ? 1.4 : 1.3}>
+      <mesh ref={wireframeRef} scale={hovered ? 0.97 : 0.9}>
         <icosahedronGeometry args={[1, 1]} />
         <meshStandardMaterial
           color="#D94E28"
@@ -89,7 +89,7 @@ function Interactive3DObject() {
 
       {/* Ring 1 — Vermilion */}
       <mesh ref={ringRef} rotation={[Math.PI / 3, 0, 0]}>
-        <torusGeometry args={[2.15, 0.022, 16, 100]} />
+        <torusGeometry args={[1.45, 0.018, 16, 100]} />
         <meshStandardMaterial
           color="#D94E28"
           roughness={0.25}
@@ -99,7 +99,7 @@ function Interactive3DObject() {
 
       {/* Ring 2 — Warm Charcoal */}
       <mesh ref={ring2Ref} rotation={[-Math.PI / 4, Math.PI / 5, 0]}>
-        <torusGeometry args={[2.6, 0.015, 16, 100]} />
+        <torusGeometry args={[1.75, 0.012, 16, 100]} />
         <meshStandardMaterial
           color="#575651"
           roughness={0.3}
@@ -114,10 +114,10 @@ function Interactive3DObject() {
 
 function OrbitNodes() {
   const nodes = [
-    { pos: [-2.4, 1.6, 0] as [number, number, number], color: '#D94E28', scale: 0.16, speed: 1.8 },
-    { pos: [2.6, 1.1, -0.5] as [number, number, number], color: '#1A1A18', scale: 0.2, speed: 1.5 },
-    { pos: [-2.0, -1.8, 0.5] as [number, number, number], color: '#575651', scale: 0.14, speed: 2.0 },
-    { pos: [2.3, -1.6, 0.2] as [number, number, number], color: '#D94E28', scale: 0.15, speed: 1.4 },
+    { pos: [-1.6, 1.1, 0] as [number, number, number], color: '#D94E28', scale: 0.11, speed: 1.8 },
+    { pos: [1.7, 0.8, -0.4] as [number, number, number], color: '#1A1A18', scale: 0.14, speed: 1.5 },
+    { pos: [-1.4, -1.2, 0.4] as [number, number, number], color: '#575651', scale: 0.1, speed: 2.0 },
+    { pos: [1.5, -1.1, 0.2] as [number, number, number], color: '#D94E28', scale: 0.11, speed: 1.4 },
   ];
 
   return (

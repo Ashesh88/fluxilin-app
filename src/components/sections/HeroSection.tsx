@@ -20,7 +20,7 @@ export function HeroSection() {
       {/* 3D Architectural Canvas — right side (desktop only) */}
       {isDesktop && (
         <div className="absolute right-0 top-0 bottom-0 w-[46%] z-10 pointer-events-auto cursor-grab active:cursor-grabbing">
-          <CanvasContainer cameraPosition={[0, 0, 7]} fov={42} className="w-full h-full">
+          <CanvasContainer cameraPosition={[0, 0, 8.2]} fov={42} className="w-full h-full">
             <HeroScene />
           </CanvasContainer>
         </div>
