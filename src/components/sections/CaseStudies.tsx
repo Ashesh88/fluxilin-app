@@ -22,9 +22,9 @@ export function CaseStudies() {
               <div className="w-8 h-px bg-[#A3E635]" /> Case Studies
             </div>
             <h2 className="font-display text-4xl sm:text-5xl font-bold text-main leading-tight">
-              Real campaigns.
+              Real projects.
               <br />
-              <span className="text-muted">Verified results.</span>
+              <span className="text-muted">Measurable results.</span>
             </h2>
           </div>
 
@@ -66,14 +66,14 @@ export function CaseStudies() {
                 <Image src={study.heroImage} alt={study.title} fill className="object-cover" />
                 <div className="absolute inset-0 bg-gradient-to-t lg:bg-gradient-to-r from-[#13131A] via-[#13131A]/30 to-transparent" />
                 <div className="absolute top-5 left-5">
-                  <span className="text-xs font-semibold bg-black/70 backdrop-blur-sm border border-border text-main px-3 py-1.5 rounded-full">
+                  <span className="text-xs font-semibold bg-black/70 backdrop-blur-sm border border-white/20 text-white px-3 py-1.5 rounded-full">
                     {study.client} · {study.clientCategory}
                   </span>
                 </div>
                 <div className="absolute bottom-5 left-5 right-5">
-                  <div className="bg-black/80 backdrop-blur-md border border-border rounded-xl p-4 text-xs text-main">
-                    <span className="text-[#818CF8] font-semibold block mb-1">Creator Squad</span>
-                    <strong>{study.creatorsCount} creators</strong> across {study.platforms.slice(0, 2).join(', ')}
+                  <div className="bg-black/80 backdrop-blur-md border border-border rounded-xl p-4 text-xs text-white">
+                    <span className="text-[#818CF8] font-semibold block mb-1">Tech Stack</span>
+                    <strong>{study.platforms.slice(0, 2).join(' · ')}</strong>
                   </div>
                 </div>
               </div>
@@ -110,7 +110,7 @@ export function CaseStudies() {
                 <div className="mt-6 pt-6 border-t border-border-subtle">
                   <a href="#contact"
                     className="inline-flex items-center gap-2 text-sm font-semibold text-[#6366F1] hover:text-[#818CF8] transition-colors">
-                    Replicate this campaign
+                    Start a similar project
                     <ArrowUpRight className="w-4 h-4" />
                   </a>
                 </div>

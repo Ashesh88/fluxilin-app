@@ -81,19 +81,19 @@ export function Navbar() {
         <div className="hidden md:flex items-center gap-4">
           <ThemeToggle />
           <a
-            href="https://docs.google.com/forms/d/e/1FAIpQLSfpZkYNRiL5cxcQpjdPCJAILpUOpnjw0LM_M-8rqPIH3yk2xw/viewform"
+            href="https://wa.me/919214645846?text=Hi%20Fluxilin!%20I%20want%20to%20discuss%20a%20project."
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-2 text-sm font-medium text-main hover:bg-card-hover bg-card px-5 py-2.5 rounded-lg border border-border-subtle transition-colors"
           >
-            For Creators
+            WhatsApp Us
           </a>
           <a
             href="#contact"
             onClick={(e) => handleNavClick(e, '#contact')}
             className="flex items-center gap-1.5 bg-[#6366F1] hover:bg-[#4F46E5] text-white text-sm font-semibold px-5 py-2.5 rounded-lg transition-colors"
           >
-            For Brands
+            Get a Quote
             <ArrowUpRight className="w-4 h-4 text-white" />
           </a>
         </div>
@@ -123,20 +123,20 @@ export function Navbar() {
               </a>
             ))}
             <a
-              href="https://docs.google.com/forms/d/e/1FAIpQLSfpZkYNRiL5cxcQpjdPCJAILpUOpnjw0LM_M-8rqPIH3yk2xw/viewform"
+              href="https://wa.me/919214645846?text=Hi%20Fluxilin!%20I%20want%20to%20discuss%20a%20project."
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => setOpen(false)}
               className="mt-1 flex items-center justify-center gap-2 bg-card border border-border-subtle text-main text-sm font-medium px-5 py-2.5 rounded-lg"
             >
-              For Creators
+              WhatsApp Us
             </a>
             <a
               href="#contact"
               onClick={(e) => handleNavClick(e, '#contact')}
               className="flex items-center justify-center gap-2 bg-[#6366F1] text-white text-sm font-semibold px-5 py-3 rounded-lg"
             >
-              For Brands <ArrowUpRight className="w-4 h-4 text-white" />
+              Get a Quote <ArrowUpRight className="w-4 h-4 text-white" />
             </a>
           </div>
         </div>
@@ -144,6 +144,7 @@ export function Navbar() {
     </header>
   );
 }
+
 
 
 

@@ -21,23 +21,24 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
-  title: 'Fluxilin — India\'s Influencer Marketing Agency | Where Brands Grow',
+  title: 'Fluxilin — Full-Service Digital Agency India | Web, Apps, AI & Ads',
   description:
-    'Fluxilin connects ambitious brands with India\'s top creators. Data-driven influencer campaigns, vernacular reach, real ROAS — not vanity metrics.',
+    'Fluxilin is a full-service digital agency in India. We build websites, mobile apps, AI integrations, CRM systems, and run Google Ads & social media campaigns.',
   keywords: [
-    'Influencer Marketing Agency India',
-    'Creator Marketing Agency',
-    'D2C Brand Growth India',
-    'UGC Agency India',
-    'Performance Influencer Campaigns',
+    'Digital Agency India',
+    'Web Development Agency India',
+    'App Development India',
+    'Google Ads Agency India',
+    'AI Integration Services India',
+    'Social Media Management India',
   ],
   icons: {
     icon: '/logo.png',
     apple: '/logo.png',
   },
   openGraph: {
-    title: 'Fluxilin — India\'s Influencer Marketing Agency',
-    description: 'Scale your brand with India\'s top creators. Real reach. Real results.',
+    title: 'Fluxilin — Full-Service Digital Agency India',
+    description: 'Web dev, mobile apps, AI, Google Ads & social media. All under one roof.',
     type: 'website',
   },
 };

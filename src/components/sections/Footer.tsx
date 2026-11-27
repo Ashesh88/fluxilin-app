@@ -77,7 +77,7 @@ export function Footer() {
             </Link>
 
             <p className="text-sm text-subtle leading-relaxed mb-6 max-w-xs">
-              Full-service digital agency â€” web development, mobile apps, AI integration, Google Ads, and social media. All under one roof.
+              Full-service digital agency — web development, mobile apps, AI integration, Google Ads, and social media. All under one roof.
             </p>
 
             <div className="flex items-center gap-3 mb-8">
@@ -157,11 +157,11 @@ export function Footer() {
 
               <div className="pt-2 border-t border-border-subtle space-y-1.5">
                 <span className="text-[10px] text-muted uppercase font-bold tracking-wider block">Direct Line</span>
-                <a href="tel:+919214645840" className="text-xs font-semibold text-main hover:text-[#A3E635] flex items-center gap-2 transition-colors">
+                <a href="tel:+919214645846" className="text-xs font-semibold text-main hover:text-[#A3E635] flex items-center gap-2 transition-colors">
                   <Phone className="w-3.5 h-3.5 text-[#A3E635]" />
-                  +91 92146 45840
+                  +91 92146 45846
                 </a>
-                <a href="https://wa.me/919214645840?text=Hi%20Fluxilin%2C%20I%20want%20to%20discuss%20an%20project." target="_blank" rel="noopener noreferrer" className="text-xs text-muted hover:text-[#A3E635] flex items-center gap-2 transition-colors">
+                <a href="https://wa.me/919214645846?text=Hi%20Fluxilin!%20I%20want%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" className="text-xs text-muted hover:text-[#A3E635] flex items-center gap-2 transition-colors">
                   <MessageCircle className="w-3.5 h-3.5 text-[#A3E635]" />
                   Chat on WhatsApp
                 </a>
@@ -176,7 +176,7 @@ export function Footer() {
 
         {/* Bottom bar */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-subtle">
-          <div>Â© {new Date().getFullYear()} Fluxilin Media Pvt. Ltd. All rights reserved.</div>
+          <div>© {new Date().getFullYear()} Fluxilin Digital. All rights reserved.</div>
           <div className="flex items-center gap-5">
             {LEGAL.map((item) => (
               <Link
@@ -193,4 +193,5 @@ export function Footer() {
     </footer>
   );
 }
+
 

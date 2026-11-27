@@ -43,7 +43,7 @@ export function DataStorySection() {
         </div>
 
         {/* Featured hero stat */}
-        <div className="mb-8 p-8 lg:p-12 rounded-3xl bg-gradient-to-br from-[#6366F1]/20 via-[#13131A] to-[#13131A] border border-[#6366F1]/30 relative overflow-hidden">
+        <div className="mb-8 p-8 lg:p-12 rounded-3xl bg-gradient-to-br from-[#6366F1]/20 via-card to-card border border-[#6366F1]/30 relative overflow-hidden">
           <div className="absolute top-0 right-0 w-72 h-72 bg-[#6366F1]/10 rounded-full blur-3xl" />
           <div className="relative grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
             <div>

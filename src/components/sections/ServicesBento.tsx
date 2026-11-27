@@ -1,14 +1,14 @@
-'use client';
+﻿'use client';
 
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Target, Sparkles, Video, Globe, BarChart3, Crown, CheckCircle2 } from 'lucide-react';
+import { Target, Sparkles, Smartphone, Globe, BarChart3, Crown, CheckCircle2 } from 'lucide-react';
 import { SERVICES } from '@/data/services';
 
 const icons: Record<string, React.ReactNode> = {
   Target: <Target className="w-5 h-5" />,
   Sparkles: <Sparkles className="w-5 h-5" />,
-  Video: <Video className="w-5 h-5" />,
+  Smartphone: <Smartphone className="w-5 h-5" />,
   Globe: <Globe className="w-5 h-5" />,
   BarChart3: <BarChart3 className="w-5 h-5" />,
   Crown: <Crown className="w-5 h-5" />,
@@ -16,12 +16,12 @@ const icons: Record<string, React.ReactNode> = {
 
 // Bento size mapping
 const sizeMap: Record<string, string> = {
-  'creator-matchmaking': 'md:col-span-8',
-  'campaign-management': 'md:col-span-4',
-  'ugc-studio': 'md:col-span-4',
-  'regional-vernacular': 'md:col-span-8',
-  'performance-analytics': 'md:col-span-6',
-  'ambassador-programs': 'md:col-span-6',
+  'web-development': 'md:col-span-8',
+  'app-development': 'md:col-span-4',
+  'ai-integration': 'md:col-span-4',
+  'crm-systems': 'md:col-span-8',
+  'google-ads': 'md:col-span-6',
+  'social-media': 'md:col-span-6',
 };
 
 export function ServicesBento() {
@@ -36,9 +36,9 @@ export function ServicesBento() {
             <div className="w-8 h-px bg-[#6366F1]" /> Services
           </div>
           <h2 className="font-display text-4xl sm:text-5xl font-bold text-main leading-tight">
-            Everything you need to
+            Everything your business needs
             <br />
-            <span className="text-gradient-accent">dominate creator media.</span>
+            <span className="text-gradient-accent">to grow digitally.</span>
           </h2>
         </div>
 
@@ -79,3 +79,4 @@ export function ServicesBento() {
     </section>
   );
 }
+
