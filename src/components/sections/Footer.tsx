@@ -3,6 +3,7 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
+import { usePathname, useRouter } from 'next/navigation';
 import { ArrowUpRight, CheckCircle2, Phone, MessageCircle } from 'lucide-react';
 import { InstagramIcon, YoutubeIcon, LinkedinIcon, TwitterIcon } from '@/components/ui/SocialIcons';
 
@@ -36,6 +37,8 @@ const LEGAL = [
 export function Footer() {
   const [email, setEmail] = useState('');
   const [done, setDone] = useState(false);
+  const pathname = usePathname();
+  const router = useRouter();
 
   const onSubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -49,7 +52,11 @@ export function Footer() {
     if (!href.startsWith('#')) return;
     e.preventDefault();
     if (href === '#') return;
-    document.querySelector(href)?.scrollIntoView({ behavior: 'smooth' });
+    if (pathname === '/') {
+      document.querySelector(href)?.scrollIntoView({ behavior: 'smooth' });
+    } else {
+      router.push('/' + href);
+    }
   };
 
   return (

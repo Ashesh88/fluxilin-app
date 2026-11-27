@@ -109,7 +109,7 @@ function FAQItem({ q, a }: { q: string; a: string }) {
 
 export default function WebsitesPage() {
   return (
-    <main className="bg-base text-main overflow-hidden">
+    <div className="bg-base text-main overflow-hidden">
       {/* HERO */}
       <section className="relative pt-36 pb-24 px-6 border-b border-border">
         <div className="max-w-5xl mx-auto">
@@ -322,6 +322,6 @@ export default function WebsitesPage() {
           </a>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

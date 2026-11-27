@@ -89,14 +89,14 @@ export function Navbar() {
           >
             WhatsApp
           </a>
-          <a
-            href="#contact"
+          <Link
+            href={pathname === '/' ? '#contact' : '/#contact'}
             onClick={(e) => handleNavClick(e, '#contact')}
             className="flex items-center gap-1.5 bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white text-sm font-semibold px-5 py-2 transition-colors"
           >
             Get a Quote
             <ArrowUpRight className="w-4 h-4 text-white" />
-          </a>
+          </Link>
         </div>
 
         {/* Mobile toggle */}
@@ -135,13 +135,13 @@ export function Navbar() {
             >
               WhatsApp Us
             </a>
-            <a
-              href="#contact"
+            <Link
+              href={pathname === '/' ? '#contact' : '/#contact'}
               onClick={(e) => handleNavClick(e, '#contact')}
               className="flex items-center justify-center gap-2 bg-[var(--accent)] text-white text-sm font-semibold px-5 py-3"
             >
               Get a Quote <ArrowUpRight className="w-4 h-4 text-white" />
-            </a>
+            </Link>
           </div>
         </div>
       )}
